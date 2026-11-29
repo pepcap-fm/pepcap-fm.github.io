@@ -6,19 +6,20 @@
   --line: #333333;
   --line-heavy: #ffffff;
   /* MoMA Exhibition Accent Palette */
-  --moma-orange: #ff3b00;
+  --moma-orange: #4ade80;
   --moma-cyan: #00a5e5;
   --moma-yellow: #ffd100;
   --moma-green: #00b140;
   --moma-magenta: #e6007e;
-  --sage: #ff3b00;
+  --sage: #4ade80;
   --sage-soft: #161616;
   --deep: #000000;
-  --gold: #ff3b00;
+  --gold: #4ade80;
   --cream: #000000;
   --card: #0a0a0a;
-  --btn: #ff3b00;
-  --btn-ink: #ffffff;
+  --btn: #4ade80;
+  --btn-ink: #000000;
+  --accent-ink: #15803d;
   --serif: "Newsreader", Georgia, "Times New Roman", serif;
   --sans: "DM Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   box-sizing: border-box;
@@ -142,7 +143,7 @@ section {
 
 .brand span {
   font-weight: 700;
-  color: var(--moma-orange);
+  color: var(--accent-ink);
   font-size: clamp(0.92rem, 1.35vw, 1.12rem);
   letter-spacing: -0.01em;
   margin-left: 14px;
@@ -187,7 +188,7 @@ section {
 
 .nav a.cta {
   background: var(--moma-orange);
-  color: #ffffff;
+  color: #000000;
   font-weight: 700;
   margin-left: 4px;
   border-color: var(--moma-orange);
@@ -219,7 +220,7 @@ section {
   padding: 15px 26px;
   border-radius: 0;
   background: var(--moma-orange);
-  color: #ffffff;
+  color: #000000;
   text-decoration: none;
   border: 2px solid var(--moma-orange);
   cursor: pointer;
@@ -343,7 +344,7 @@ section {
 }
 
 .box.plan .eyebrow {
-  color: var(--moma-orange);
+  color: var(--accent-ink);
 }
 
 .plan ul {
@@ -406,7 +407,11 @@ section {
 }
 
 .light-section > .wrap > .eyebrow {
-  color: var(--moma-orange);
+  color: var(--accent-ink);
+}
+
+.how .box .eyebrow {
+  color: var(--accent-ink);
 }
 
 .light-section p {
@@ -420,12 +425,21 @@ section {
   border-top-width: 8px;
 }
 
+.light-section .box .eyebrow {
+  color: var(--accent-ink);
+}
+
+.light-section .box.ai-demo .eyebrow,
+.light-section .box.sample-docs .eyebrow {
+  color: var(--moma-orange);
+}
+
 /* Distinct MoMA Exhibition Top Bars on the 3 AI Cards */
 .light-section .cols.three .box:nth-child(1) {
   border-top-color: var(--moma-orange);
 }
 .light-section .cols.three .box:nth-child(1) .eyebrow {
-  color: var(--moma-orange);
+  color: var(--accent-ink);
 }
 
 .light-section .cols.three .box:nth-child(2) {
@@ -552,7 +566,7 @@ section {
 }
 
 .ai-pane.ai-out .eyebrow {
-  color: var(--moma-orange) !important;
+  color: var(--accent-ink) !important;
 }
 
 .ai-pane.ai-out pre {
@@ -597,8 +611,8 @@ section {
 }
 
 .cream .cols.three .box .schedule-link {
-  color: var(--moma-orange);
-  border-color: var(--moma-orange);
+  color: var(--accent-ink);
+  border-color: var(--accent-ink);
 }
 
 .cream .cols.three .box .eyebrow {
@@ -654,9 +668,9 @@ section {
   font: 700 0.85rem var(--sans);
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: var(--moma-orange);
+  color: var(--accent-ink);
   text-decoration: none;
-  border-bottom: 2px solid var(--moma-orange);
+  border-bottom: 2px solid var(--accent-ink);
 }
 
 .schedule-link:hover {
@@ -679,7 +693,7 @@ section {
 }
 
 .consult-centered .eyebrow {
-  color: var(--moma-orange);
+  color: var(--accent-ink);
 }
 
 .consult-centered h3 {
@@ -741,7 +755,7 @@ section {
 
 .consult-form .btn {
   background: var(--moma-orange);
-  color: #ffffff;
+  color: #000000;
   border-color: var(--moma-orange);
   width: 100%;
   margin-top: 6px;
@@ -756,7 +770,7 @@ section {
 .form-status {
   margin: 4px 0 0;
   font: 700 0.86rem var(--sans);
-  color: var(--moma-orange);
+  color: var(--accent-ink);
   text-align: center;
 }
 
@@ -974,7 +988,7 @@ footer.f small {
 }
 
 .faq .eyebrow {
-  color: var(--moma-orange);
+  color: var(--accent-ink);
 }
 
 .faq h2 {
@@ -1013,7 +1027,7 @@ footer.f small {
   content: "+";
   flex: none;
   font: 700 1.4rem var(--sans);
-  color: var(--moma-orange);
+  color: var(--accent-ink);
 }
 
 .faq-item[open] summary::after {
